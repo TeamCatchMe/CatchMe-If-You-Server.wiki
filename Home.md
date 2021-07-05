@@ -8,7 +8,7 @@
 ***
 
 
-### **template** 
+### **test** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
 | GET | [get test](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Btest%5D-get) | 최영재 | /test |
