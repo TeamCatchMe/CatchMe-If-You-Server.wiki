@@ -8,7 +8,7 @@
 ***
 
 
-### **뷰이름** 
+### **template** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
 | GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
@@ -17,7 +17,70 @@
 
 <br>
 
+### **로그인** 
+| Method | 기능 | 담당자 | URL  |
+| ----- |  ---- | ---- | ---- |
+| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
+| POST | [버디 일정 등록]() | 권세훈 | /letter |
 
 
+<br>
+### **회원가입** 
+| Method | 기능 | 담당자 | URL  |
+| ----- |  ---- | ---- | ---- |
+| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
+| POST | [버디 일정 등록]() | 권세훈 | /letter |
 
 
+<br>
+### **메인** 
+| Method | 기능 | 담당자 | URL  |
+| ----- |  ---- | ---- | ---- |
+| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
+| POST | [버디 일정 등록]() | 권세훈 | /letter |
+
+
+<br>
+
+### **기록하기** 
+| Method | 기능 | 담당자 | URL  |
+| ----- |  ---- | ---- | ---- |
+| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
+| POST | [버디 일정 등록]() | 권세훈 | /letter |
+
+
+<br>
+
+### **캐릭터 상세** 
+| Method | 기능 | 담당자 | URL  |
+| ----- |  ---- | ---- | ---- |
+| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
+| POST | [버디 일정 등록]() | 권세훈 | /letter |
+
+
+<br>
+
+### **캐릭터 목록** 
+| Method | 기능 | 담당자 | URL  |
+| ----- |  ---- | ---- | ---- |
+| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
+| POST | [버디 일정 등록]() | 권세훈 | /letter |
+
+
+<br>
+### **리포트** 
+| Method | 기능 | 담당자 | URL  |
+| ----- |  ---- | ---- | ---- |
+| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
+| POST | [버디 일정 등록]() | 권세훈 | /letter |
+
+
+<br>
+### **설정** 
+| Method | 기능 | 담당자 | URL  |
+| ----- |  ---- | ---- | ---- |
+| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
+| POST | [버디 일정 등록]() | 권세훈 | /letter |
+
+
+<br>
