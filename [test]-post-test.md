@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|GET|/buddy|main|버디 정보 조회|
+|POST|/post|test|test용 post|
 
 <br>
 
@@ -10,16 +10,17 @@
 ## 🏹 Request Header
 
 ```
-{
-    "Content-Type":"application/json"
-    "jwt":"머시기뭐시기"
-}
+
 ```
 
 
 ## 🏹 Request Body
 
 ```
+{
+    "text":"어쩌구저쩌구"
+    "image": 어쩌구.png
+}
 ```
 
 ***
@@ -34,23 +35,19 @@
 {
     "status": 200,
     "success": true,
-    "message": "버디 정보 조회 성공",
+    "message": "텍스트 및 사진 불러오기 성공",
     "data": {
-               "name": "버디",
-               "age" : 9,
-               "cute" : 100,
-               "friend" : "최영재"
- 
+        "text": "안녕하세요",
+        "image": "이미지 URL.jpeg"
     }
 }
 ```
 
 |데이터|타입|설명|
 |------|---|---|
-| name | STRING |버디 이름 정보|
-| age | INT |버디 나이 정보|
-| cute |INT|버디 귀여움 수치|
-| friend | STRING |버디 친구 이름 정보|
+| text | STRING | test용 텍스트 |
+| image | STRING | test용 이미지 |
+
 
 
 ### 🔴 Fail
@@ -59,8 +56,9 @@
 
 ```
 {
-    "status": 500,
-    "success": false,
-    "message": "서버 내부 에러"
+    "status" : 400,
+    "success" : false,
+    "message" : "에러",
+    "data" : null
 }
 ```
