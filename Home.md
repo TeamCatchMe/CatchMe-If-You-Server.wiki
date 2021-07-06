@@ -10,7 +10,7 @@
 
 ### **test** 
 | Method | 기능 | 담당자 | URL  |
-| ----- |  ---- | ---- | ---- |
+| :-----: |  :-----:  |:-----:  | :-----:  |
 | GET | [get test](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Btest%5D-get-test) | 최영재 | /test |
 | POST | [post test](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Btest%5D-post-test) | 권세훈 | /post |
 
@@ -20,7 +20,7 @@
 
 ### **login** 
 | Method | 기능 | 담당자 | URL  |
-| ----- |  ---- | ---- | ---- |
+| :-----: | :-----:  | :-----:  | :-----:  |
 | GET | [로그인하기]() | | /login |
 
 
@@ -29,7 +29,7 @@
 
 ### **signup** 
 | Method | 기능 | 담당자 | URL  |
-| ----- |  ---- | ---- | ---- |
+| :-----:  |  :-----:  | :-----:  | :-----:  |
 | GET | [이메일 중복 체크]() | | /emailcheck |
 | POST | [회원가입]() | | /signup |
 
@@ -38,7 +38,7 @@
 
 ### **main** 
 | Method | 기능 | 담당자 | URL  |
-| ----- |  ---- | ---- | ---- |
+| :-----:  |  :-----:  | :-----:  | :-----:  |
 | GET | [캐릭터 정보 가져오기]() | | /main/ |
 
 
@@ -46,7 +46,7 @@
 
 ### **add-action** 
 | Method | 기능 | 담당자 | URL  |
-| ----- |  ---- | ---- | ---- |
+| :-----:  |  :-----:  | :-----:  | :-----:  |
 | POST | [게시글 작성]() |  | /add/ |
 
 
