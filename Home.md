@@ -21,7 +21,7 @@
 ### **login** 
 | Method | 기능 | 담당자 | URL  |
 | :-----: | :-----:  | :-----:  | :-----:  |
-| GET | [로그인하기]() | | /login |
+| GET | [로그인하기](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Blogin%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8) | | /login |
 
 
 
