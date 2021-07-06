@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|DELETE|/action/delete|edit-action|게시글 삭제하기|
+|DELETE|/delete|edit-action|게시글 삭제하기|
 
 <br>
 
