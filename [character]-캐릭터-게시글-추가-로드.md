@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|GET|/character/:characterIndex|character|캐릭터 게시글 추가로 가져오기|
+|GET|/character/:page|character|캐릭터 게시글 추가로 가져오기|
 
 <br>
 
