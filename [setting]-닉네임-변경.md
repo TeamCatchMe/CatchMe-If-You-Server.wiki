@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|GET|/editnickname|setting|닉네임 변경|
+|PUT|/editnickname|setting|닉네임 변경|
 
 <br>
 
