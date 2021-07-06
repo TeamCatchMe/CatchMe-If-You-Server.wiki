@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|GET|/signup/emailcheck|signup|회원가입 시 이메일 중복 체크|
+|GET|/emailcheck|signup|회원가입 시 이메일 중복 체크|
 
 <br>
 
