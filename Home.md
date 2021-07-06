@@ -15,83 +15,83 @@
 | POST | [post test](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Btest%5D-post-test) | 권세훈 | /post |
 
 
-### **template** 
+
+<br>
+
+### **login** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
-| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
-| POST | [버디 일정 등록]() | 권세훈 | /letter |
+| GET | [로그인하기]() | | /login |
+
 
 
 <br>
 
-### **로그인** 
+### **signup** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
-| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
-| POST | [버디 일정 등록]() | 권세훈 | /letter |
+| GET | [이메일 중복 체크]() | | /emailcheck |
+| POST | [회원가입]() | | /signup |
 
 
 <br>
 
-### **회원가입** 
+### **main** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
-| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
-| POST | [버디 일정 등록]() | 권세훈 | /letter |
+| GET | [캐릭터 정보 가져오기]() | | /main/ |
 
 
 <br>
 
-### **메인** 
+### **add-action** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
-| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
-| POST | [버디 일정 등록]() | 권세훈 | /letter |
+| POST | [게시글 작성]() |  | /add/ |
 
 
 <br>
 
-### **기록하기** 
+### **chracter** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
-| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
-| POST | [버디 일정 등록]() | 권세훈 | /letter |
+| GET | [캐릭터 상세 정보 가져오기]() | | /charcter/:characterIndex |
+| GET | [캐릭터 게시글 추가 로드]() | | /chracter/:page |
 
 
 <br>
 
-### **캐릭터 상세** 
+### **edit-action** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
-| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
-| POST | [버디 일정 등록]() | 권세훈 | /letter |
+| PUT | [게시글 수정]() | | /edit |
+| DELETE | [게시글 삭제]() | | /delete |
 
 
 <br>
 
-### **캐릭터 목록** 
+### **main-card** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
-| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
-| POST | [버디 일정 등록]() | 권세훈 | /letter |
-
+| GET | [캐릭터 목록 가져오기 - 기본(최근활동순)]() | | /maincard |
+| GET | [캐릭터 목록 가져오기 - 최다활동순]() | | /maincard/most |
+| GET | [캐릭터 목록 가져오기 - 최근생성순]() | | /maincard/resent |
 
 <br>
 
-### **리포트** 
+### **report** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
-| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
-| POST | [버디 일정 등록]() | 권세훈 | /letter |
-
+| GET | [베스트 캐릭터 조회 및 일별 게시글 조회]() | | /report |
 
 <br>
 
-### **설정** 
+### **setting** 
 | Method | 기능 | 담당자 | URL  |
 | ----- |  ---- | ---- | ---- |
-| GET | [버디 정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5B뷰-이름%5D-버디-정보-조회) | 최영재 | /buddy |
-| POST | [버디 일정 등록]() | 권세훈 | /letter |
+| PUT | [닉네임 변경]() | | /editnickname |
+| PUT | [비밀번호 변경]() | | /editpassword |
+| DELETE | [회원 탈퇴]() | | /withdraw |
 
 
 <br>
