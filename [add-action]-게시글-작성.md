@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|POST|/addaction|add-action|게시글 작성하기|
+|POST|/add|add-action|게시글 작성하기|
 
 <br>
 
