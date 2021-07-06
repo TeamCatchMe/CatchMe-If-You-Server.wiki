@@ -36,7 +36,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "게시글 작성 성공",
+    "message": "게시글 추가 로드 성공",
     "data": {
       "activityContent" :
       "activityImage" :
