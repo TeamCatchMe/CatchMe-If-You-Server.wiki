@@ -36,7 +36,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "게시글 작성 성공",
+    "message": "게시글 수정 성공",
     "data": {
     }
 }
