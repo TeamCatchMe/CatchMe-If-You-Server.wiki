@@ -76,7 +76,7 @@
 | GET | [캐릭터 목록 가져오기 - 기본(최근활동순)](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bmain-card%5D-%EC%BA%90%EB%A6%AD%ED%84%B0-%EB%AA%A9%EB%A1%9D-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0---%EA%B8%B0%EB%B3%B8(%EC%B5%9C%EA%B7%BC%ED%99%9C%EB%8F%99%EC%88%9C)) | 권세훈 | /maincard |
 | GET | [캐릭터 목록 가져오기 - 최다활동순](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bmain-card%5D-%EC%BA%90%EB%A6%AD%ED%84%B0-%EB%AA%A9%EB%A1%9D-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0---%EC%B5%9C%EB%8B%A4%ED%99%9C%EB%8F%99%EC%88%9C) | 권세훈 | /maincard/most |
 | GET | [캐릭터 목록 가져오기 - 최근생성순](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bmain-card%5D-%EC%BA%90%EB%A6%AD%ED%84%B0-%EB%AA%A9%EB%A1%9D-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0---%EC%B5%9C%EA%B7%BC%EC%83%9D%EC%84%B1%EC%88%9C) | 권세훈 | /maincard/resent |
-| POST | [캐릭터 생성하기]() | 권세훈 | /maincard |
+| POST | [캐릭터 생성하기]() | 권세훈 | /maincard/create |
 <br>
 
 ### **report** 
