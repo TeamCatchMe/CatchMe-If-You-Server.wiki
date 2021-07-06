@@ -37,7 +37,7 @@
     "success": true,
     "message": "회원가입 성공",
     "data": {
-
+       "token": "dwijdiafjalfjaiwlzxv"
     }
 }
 ```
