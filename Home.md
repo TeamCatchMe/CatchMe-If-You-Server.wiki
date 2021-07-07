@@ -9,10 +9,10 @@
 
 
 ### **test** 
-| Method | 기능 | 담당자 | URL  |
-| :-----: |  :-----:  |:-----:  | :-----:  |
-| GET | [get test](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Btest%5D-get-test) | 최영재 | /test |
-| POST | [post test](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Btest%5D-post-test) | 권세훈 | /post |
+| Method | 기능 | 담당자 | URL  | 완성 |
+| :-----: |  :-----:  |:-----:  | :-----:  |:-----:  |
+| GET | [get test](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Btest%5D-get-test) | 최영재 | /test |🔴|
+| POST | [post test](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Btest%5D-post-test) | 권세훈 | /post |🔴|
 
 
 
