@@ -10,15 +10,17 @@
 ## 🏹 Request Header
 
 ```
-{
 
-}
 ```
 
 
 ## 🏹 Request Body
 
-```
+```json
+{
+    "email": "hoho@test.com",
+    "password" : "test111"
+}
 ```
 
 ***
@@ -35,7 +37,7 @@
     "success": true,
     "message": "로그인 성공",
     "data": {
-               "token": "ddasdadawdafawfhawifhawifhawldhafajhfakjfhkjaefhakejfhaefkjahakjfh"
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImVtYWlsIjoiaG9ob0B0ZXN0LmNvbSJ9LCJpYXQiOjE2MjU2ODUwNzMsImV4cCI6MTYyNjg5NDY3M30.JcixuhbQljIrEqInJ6S3gJ63TTO8_po10atfsSGU0Iw"
     }
 }
 ```
