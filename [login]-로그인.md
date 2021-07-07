@@ -11,8 +11,7 @@
 
 ```
 {
-    "Content-Type":"application/json"
-    "jwt":"머시기뭐시기"
+
 }
 ```
 
