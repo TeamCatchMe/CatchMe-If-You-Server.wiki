@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|post|/login|login|로그인|
+|post|/user/login|login|로그인|
 
 <br>
 
