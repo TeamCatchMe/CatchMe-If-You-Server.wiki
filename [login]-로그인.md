@@ -50,9 +50,28 @@
 
 ### 🔴 Fail
 
+* 이메일이 존재하지 않는 경우
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "존재하지 않는 이메일 입니다"
+}
+```
+
+
+* 비밀번호 틀린 경우
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "비밀번호가 일치하지 않습니다."
+}
+```
+
 * 서버 에러
 
-```
+```json
 {
     "status": 500,
     "success": false,
