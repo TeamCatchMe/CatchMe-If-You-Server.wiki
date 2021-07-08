@@ -30,8 +30,8 @@
 ### **signup** 
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----:  |  :-----:  | :-----:  | :-----:  |:-----:  |
-| POST | [이메일 중복 체크](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsignup%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A4%91%EB%B3%B5-%EC%B2%B4%ED%81%AC) | 최영재 | /user/emailcheck ||
-| POST | [회원가입](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsignup%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) | 최영재 | /user/signup ||
+| POST | [이메일 중복 체크](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsignup%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A4%91%EB%B3%B5-%EC%B2%B4%ED%81%AC) | 최영재 | /user/emailcheck |✅|
+| POST | [회원가입](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsignup%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) | 최영재 | /user/signup |✅|
 
 
 <br>
