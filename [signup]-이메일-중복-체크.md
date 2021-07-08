@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|GET|/emailcheck|signup|회원가입 시 이메일 중복 체크|
+| POST |/emailcheck|/user/emailcheck|회원가입 시 이메일 중복 체크|
 
 <br>
 
@@ -10,17 +10,14 @@
 ## 🏹 Request Header
 
 ```
-{
-    "Content-Type":"application/json"
-    "jwt":"머시기뭐시기"
-}
+
 ```
 
 
 ## 🏹 Request Body
 ```
 {
-    "email":"abcde@naver.com"
+    "email":"hoho@naver.com"
 }
 ```
 
