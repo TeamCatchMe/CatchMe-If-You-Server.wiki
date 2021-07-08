@@ -33,16 +33,27 @@
 {
     "status": 200,
     "success": true,
-    "message": "이메일 중복 체크 성공",
+    "message": "사용 가능한 이메일 입니다.",
     "data": {
+        "duplicate": "available"
+    }
+}
+```
 
+```JSON
+{
+    "status": 200,
+    "success": true,
+    "message": "이미 사용중인 이메일입니다.",
+    "data": {
+        "duplicate": "unavailable"
     }
 }
 ```
 
 |데이터|타입|설명|
 |------|---|---|
-| | ||
+| duplicate |String|email 사용 가능 여부|
 
 
 
