@@ -10,16 +10,15 @@
 ## 🏹 Request Header
 
 ```
-{
-    "Content-Type":"application/json"
-    "jwt":"머시기뭐시기"
-}
 ```
 
 
 ## 🏹 Request Body
-```
+```json
 {
+    "email" : "hoho@test.com",
+    "nickname" : "테스트다",
+    "password" : "test111"
 }
 ```
 
@@ -35,10 +34,8 @@
 {
     "status": 200,
     "success": true,
-    "message": "회원가입 성공",
-    "data": {
-       "token": "dwijdiafjalfjaiwlzxv"
-    }
+    "message": "회원가입 성공"
+
 }
 ```
 
