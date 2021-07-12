@@ -21,7 +21,7 @@
 ```json
 {
     "characterName" : "캐릭터 이름",
-    "characterImageIndex" : 캐릭터 종류 인덱스 (ex 1),
+    "characterImageIndex" : 캐릭터 이미지 인덱스(종류) ex) 1,
     "characterPrivacy" : true/false
 }
 ```
