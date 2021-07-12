@@ -82,7 +82,7 @@
 ### **report** 
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----: |  :-----: | :-----: | :-----: |:-----:  |
-| GET | [베스트 캐릭터 조회 및 일별 게시글 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Breport%5D-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%A1%B0%ED%9A%8C-%EB%B0%8F-%EC%9D%BC%EB%B3%84-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C) | 권세훈 | /report ||
+| GET | [베스트 캐릭터 조회 및 일별 게시글 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Breport%5D-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%A1%B0%ED%9A%8C-%EB%B0%8F-%EC%9D%BC%EB%B3%84-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C) | 권세훈 | /report |✅|
 
 <br>
 
