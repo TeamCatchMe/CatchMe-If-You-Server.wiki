@@ -39,7 +39,7 @@
 ### **main** 
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----:  |  :-----:  | :-----:  | :-----:  |:-----:  |
-| GET | [캐릭터 정보 가져오기](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bmain%5D-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) | 최영재 | /main ||
+| GET | [캐릭터 정보 가져오기](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bmain%5D-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) | 최영재 | /main |✅|
 
 
 <br>
