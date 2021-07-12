@@ -47,7 +47,7 @@
 ### **add-action** 
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----:  |  :-----:  | :-----:  | :-----:  |:-----:  |
-| POST | [게시글 작성](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Badd-action%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1) | 최영재 | /activity/new ||
+| POST | [게시글 작성](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Badd-action%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1) | 최영재 | /activity/new |✅|
 
 
 <br>
