@@ -34,7 +34,7 @@
 {
  "status": 200,
     "success": true,
-    "message": "최근생성순 캐릭터 목록 가져오기 성공",
+    "message": "최다활동순 캐릭터 목록 가져오기 성공",
     "data": [
         {
             "characterName": "새벽 두시 반 테스트 캐릭터",
