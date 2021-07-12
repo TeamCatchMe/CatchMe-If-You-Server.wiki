@@ -19,8 +19,6 @@
 
 ## 🏹 Request Body
 ```
-{
-}
 ```
 
 ***
@@ -35,15 +33,38 @@
 {
     "status": 200,
     "success": true,
-    "message": "캐릭터 정보 가져오기 성공",
-    "data": {
-    }
+    "message": "메인 캐릭터 조회 성공",
+    "data": [
+        {
+            "characterName": "피쳐링하는 다이나믹듀오",
+            "characterIndex": 7,
+            "characterImageIndex": 2,
+            "characterLevel": 1,
+            "activityCount": 9,
+            "countPercentage": 69
+        },
+        {
+            "characterName": "발레리노 부르는 리쌍",
+            "characterIndex": 8,
+            "characterImageIndex": 2,
+            "characterLevel": 1,
+            "activityCount": 4,
+            "countPercentage": 30
+        }
+    ]
 }
 ```
 
 |데이터|타입|설명|
 |------|---|---|
-| | ||
+| characterName | String |캐릭터의 이름|
+| characterIndex | Int|캐릭터 인덱스|
+| characterImageIndex |Int |캐릭터 이미지|
+| characterLevel |Int |캐릭터 레벨|
+| activityCount |Int |활동 리포트에 들어갈 캐릭터 총 활동 수|
+| countPercentage | Int |활동 리포트에 들어갈 전체중 해당 캐릭터의 활동 퍼센트|
+
+
 
 
 
