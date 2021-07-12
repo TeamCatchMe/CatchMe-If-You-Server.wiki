@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|POST|/activity/add|add-action|게시글 작성하기|
+|POST|/activity/new|add-action|게시글 작성하기|
 
 <br>
 
@@ -11,7 +11,7 @@
 
 ```
 {
-    "Content-Type":"application/json"
+    "Content-Type":"multipart/form-data"
     "jwt":"머시기뭐시기"
 }
 ```
@@ -20,9 +20,12 @@
 ## 🏹 Request Body
 ```
 {
-    "date":"2021.07.06",
-    "content":"오늘은 신나게 놀았어요.",
-    "image":"asdad.jpeg"
+    "activityImage":asdad.jpeg,
+    "activityContent":"알렉산더처럼 왕",
+    "activityYear":2021,
+    "activityMonth":07,
+    "activityDay": 01,
+    "characterIndex":7
 
 }
 ```
@@ -39,17 +42,9 @@
 {
     "status": 200,
     "success": true,
-    "message": "게시글 작성 성공",
-    "data": {
-    }
+    "message": "게시글 생성 성공"
 }
 ```
-
-|데이터|타입|설명|
-|------|---|---|
-| | ||
-
-
 
 ### 🔴 Fail
 
