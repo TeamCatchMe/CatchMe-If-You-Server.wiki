@@ -4,7 +4,7 @@
 
 <br>
 
-[여기에는 해당 뷰 사진 올라감]
+![activity_delete](https://user-images.githubusercontent.com/49263163/125510801-3fc64352-5e32-44bd-8a84-9b7a35fb293f.png)
 
 
 ## 🏹 Request Header
