@@ -12,7 +12,7 @@
 ```JSON
 {
     "Content-Type":"application/json"
-    "token":"머시기뭐시기"
+    "token""머시기뭐시기"
 }
 ```
 
@@ -20,7 +20,7 @@
 ## 🏹 Request Body
 ```JSON
 {
-    "activityImage":asdad.jpeg,
+    "activityImage"
     "activityContent":"알렉산더처럼 왕",
     "activityYear":"2021",
     "activityMonth":"07",
