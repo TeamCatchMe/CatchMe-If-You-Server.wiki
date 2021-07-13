@@ -9,10 +9,10 @@
 
 ## 🏹 Request Header
 
-```
+```JSON
 {
     "Content-Type":"application/json"
-    "jwt":"머시기뭐시기"
+    "token":"머시기뭐시기"
 }
 ```
 
