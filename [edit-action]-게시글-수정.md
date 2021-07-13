@@ -4,15 +4,14 @@
 
 <br>
 
-[여기에는 해당 뷰 사진 올라감]
-
+![edit-action](https://user-images.githubusercontent.com/49263163/125482884-8855724c-b38d-4c96-a7bd-fed93abd42d9.png)
 
 ## 🏹 Request Header
 
 ```JSON
 {
     "Content-Type":"application/json"
-    "token""머시기뭐시기"
+    "token":"머시기뭐시기"
 }
 ```
 
@@ -20,7 +19,7 @@
 ## 🏹 Request Body
 ```JSON
 {
-    "activityImage"
+    "activityImage":abcde.jpeg,
     "activityContent":"알렉산더처럼 왕",
     "activityYear":"2021",
     "activityMonth":"07",
