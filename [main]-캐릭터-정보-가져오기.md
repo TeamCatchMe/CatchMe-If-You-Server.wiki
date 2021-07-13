@@ -12,7 +12,7 @@
 ```JSON
 {
     "Content-Type":"application/json"
-    "token":"머시기뭐시기"
+    "token":"뭐시기뭐시기"
 }
 ```
 
