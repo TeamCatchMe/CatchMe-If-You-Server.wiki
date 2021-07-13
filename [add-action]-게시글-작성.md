@@ -4,12 +4,11 @@
 
 <br>
 
-[여기에는 해당 뷰 사진 올라감]
-
+![add-action](https://user-images.githubusercontent.com/49263163/125482874-81edc086-d6cf-4326-94dc-70755c68956f.png)
 
 ## 🏹 Request Header
 
-```JSON
+```json
 {
     "Content-Type":"multipart/form-data"
     "token":"머시기뭐시기"
@@ -18,7 +17,7 @@
 
 
 ## 🏹 Request Body
-```JSON
+```json
 {
     "activityImage":asdad.jpeg,
     "activityContent":"알렉산더처럼 왕",
