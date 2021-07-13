@@ -9,7 +9,7 @@
 
 ## 🏹 Request Header
 
-```
+```JSON
 {
     "Content-Type":"multipart/form-data"
     "token":"머시기뭐시기"
@@ -18,7 +18,7 @@
 
 
 ## 🏹 Request Body
-```
+```JSON
 {
     "activityImage":asdad.jpeg,
     "activityContent":"알렉산더처럼 왕",
