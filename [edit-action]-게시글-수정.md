@@ -32,7 +32,7 @@
 
 
 |데이터|타입|설명|
-|------|---|---|
+|:------:|:---:|:---:|
 | activityImage | image|수정할 활동 기록 이미지|
 | activityContent | string|수정할 활동 내용|
 | activityYear | string |수정할 활동 기록 년|
