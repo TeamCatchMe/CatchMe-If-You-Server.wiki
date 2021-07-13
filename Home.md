@@ -66,8 +66,8 @@
 ### **edit-action** 
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----: |  :-----: | :-----: | :-----: |:-----:  |
-| POST | [게시글 수정](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bedit-action%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%88%98%EC%A0%95) | 최영재 | /edit ||
-| POST | [게시글 삭제](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bedit-action%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C) | 최영재 | /delete ||
+| POST | [게시글 수정](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bedit-action%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%88%98%EC%A0%95) | 최영재 | /activity/edit ||
+| POST | [게시글 삭제](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bedit-action%5D-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C) | 최영재 | /activity/delete ||
 
 
 <br>
