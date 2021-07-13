@@ -72,7 +72,7 @@
 
 * 서버 에러
 
-```
+```json
 {
     "status": 500,
     "success": false,
