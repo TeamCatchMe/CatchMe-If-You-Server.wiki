@@ -4,8 +4,7 @@
 
 <br>
 
-[여기에는 해당 뷰 사진 올라감]
-
+![signup](https://user-images.githubusercontent.com/49263163/125482897-2c83ee92-1f5e-4c55-a691-175d91198222.png)
 
 ## 🏹 Request Header
 
