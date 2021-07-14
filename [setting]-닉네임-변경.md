@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|PUT|/editnickname|setting|닉네임 변경|
+|POST|/setting/nickname|setting|닉네임 변경|
 
 <br>
 
@@ -9,16 +9,16 @@
 
 ## 🏹 Request Header
 
-```
+```json
 {
     "Content-Type":"application/json"
-    "jwt":"머시기뭐시기"
+    "token":"머시기뭐시기"
 }
 ```
 
 
 ## 🏹 Request Body
-```
+```json
 {
 }
 ```
