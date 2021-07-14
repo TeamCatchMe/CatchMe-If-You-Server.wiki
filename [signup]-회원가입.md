@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|POST|/signup|signup|회원가입|
+|POST|/user/signup|signup|회원가입|
 
 <br>
 
