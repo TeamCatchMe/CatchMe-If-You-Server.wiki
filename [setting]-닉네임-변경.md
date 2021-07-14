@@ -36,11 +36,11 @@
 
 ### 🔵 success 
 
-* 현재 닉네임과 동일한 경우
+* 현재 닉네임과 동일한 경우 - 변경 실패
 ```JSON
 {
     "status": 200,
-    "success": true,
+    "success": false,
     "message": "현재와 같은 닉네임"
 }
 ```
@@ -53,8 +53,6 @@
     "message": "닉네임 수정 완료",
 }
 ```
-
-
 
 
 
