@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|DELETE|/withdraw|setting|회원 탈퇴하기|
+|POST|/setting/withdraw|setting|회원 탈퇴하기|
 
 <br>
 
@@ -9,7 +9,7 @@
 
 ## 🏹 Request Header
 
-```
+```json
 {
     "Content-Type":"application/json"
     "jwt":"머시기뭐시기"
@@ -19,8 +19,6 @@
 
 ## 🏹 Request Body
 ```
-{
-}
 ```
 
 ***
@@ -36,14 +34,8 @@
     "status": 200,
     "success": true,
     "message": "회원 탈퇴 성공",
-    "data": {
-    }
 }
 ```
-
-|데이터|타입|설명|
-|------|---|---|
-| | ||
 
 
 
@@ -51,7 +43,7 @@
 
 * 서버 에러
 
-```
+```json
 {
     "status": 500,
     "success": false,
