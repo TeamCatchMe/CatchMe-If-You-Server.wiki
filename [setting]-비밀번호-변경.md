@@ -9,7 +9,7 @@
 
 ## 🏹 Request Header
 
-```
+```json
 {
     "Content-Type":"application/json"
     "jwt":"머시기뭐시기"
@@ -18,7 +18,7 @@
 
 
 ## 🏹 Request Body
-```
+```json
 {
     "password" : "test111"
 }
