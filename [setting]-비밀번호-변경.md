@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|PUT|/editpassword|setting|비밀번호 변경|
+|PUT|/setting/password|setting|비밀번호 변경|
 
 <br>
 
@@ -20,8 +20,14 @@
 ## 🏹 Request Body
 ```
 {
+    "password" : "test111"
 }
 ```
+
+|데이터|타입|설명|
+|------|---|---|
+| password | string |변경할 비밀번호|
+
 
 ***
 
@@ -31,19 +37,24 @@
 
 ### 🔵 success 
 
+* 현재 비밀번호와 똑같은 경우
+```JSON
+{
+    "status": 200,
+    "success": false,
+    "message": "현재 비밀번호와 똑같습니다."
+}
+```
+
+* 비밀번호 변경 성공
 ```JSON
 {
     "status": 200,
     "success": true,
-    "message": "비밀번호 변경 성공",
-    "data": {
-    }
+    "message": "비밀번호 변경 성공"
 }
 ```
 
-|데이터|타입|설명|
-|------|---|---|
-| | ||
 
 
 
@@ -51,7 +62,7 @@
 
 * 서버 에러
 
-```
+```json
 {
     "status": 500,
     "success": false,
