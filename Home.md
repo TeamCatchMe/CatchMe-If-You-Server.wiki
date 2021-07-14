@@ -90,10 +90,10 @@
 ### **setting** 
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----: |  :-----: | :-----: | :-----: |:-----:  |
-| POST | [닉네임 변경](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsetting%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EB%B3%80%EA%B2%BD) | 최영재 | /setting/nickname ||
-| POST | [비밀번호 변경](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsetting%5D-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD) | 최영재 | /setting/password ||
-| POST | [현재 비밀번호 체크](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsetting%5D-비밀번호-변경) | 최영재 | /setting/passwordcheck ||
-| POST | [회원 탈퇴](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsetting%5D-%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4) | 최영재 | /setting/withdraw ||
+| POST | [닉네임 변경](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsetting%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EB%B3%80%EA%B2%BD) | 최영재 | /setting/nickname | ✅ |
+| POST | [비밀번호 변경](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsetting%5D-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD) | 최영재 | /setting/password | ✅ |
+| POST | [현재 비밀번호 체크](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsetting%5D-비밀번호-변경) | 최영재 | /setting/passwordcheck | ✅ |
+| POST | [회원 탈퇴](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bsetting%5D-%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4) | 최영재 | /setting/withdraw | ✅ |
 
 
 <br>
