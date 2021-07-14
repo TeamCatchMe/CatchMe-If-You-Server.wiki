@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|PUT|/setting/password|setting|비밀번호 변경|
+|POST|/setting/password|setting|비밀번호 변경|
 
 <br>
 
