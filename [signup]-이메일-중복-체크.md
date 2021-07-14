@@ -42,7 +42,7 @@
 ```JSON
 {
     "status": 200,
-    "success": true,
+    "success": false,
     "message": "이미 사용중인 이메일입니다.",
     "data": {
         "duplicate": "unavailable"
