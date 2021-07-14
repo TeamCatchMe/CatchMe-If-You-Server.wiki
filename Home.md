@@ -10,15 +10,7 @@
 ***
 
 
-### **test** 
-| Method | 기능 | 담당자 | URL  | 완성 |
-| :-----: |  :-----:  |:-----:  | :-----:  |:-----:  |
-| GET | [get test](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Btest%5D-get-test) | 최영재 | /test |✅|
-| POST | [post test](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Btest%5D-post-test) | 권세훈 | /post |✅|
 
-
-
-<br>
 
 ### **login** 
 | Method | 기능 | 담당자 | URL  | 완성 |
@@ -57,7 +49,7 @@
 ### **character** 
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----: |  :-----: | :-----: | :-----: |:-----:  |
-| GET | [캐릭터 상세 정보 가져오기](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bcharacter%5D-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%83%81%EC%84%B8%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) | 권세훈 | /character |✅|
+| GET | [캐릭터 상세 정보 가져오기](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bcharacter%5D-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%83%81%EC%84%B8%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) | 권세훈 | /character/:characterIndex |✅|
 
 <br>
 
@@ -82,7 +74,7 @@
 ### **report** 
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----: |  :-----: | :-----: | :-----: |:-----:  |
-| GET | [베스트 캐릭터 조회 및 일별 게시글 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Breport%5D-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%A1%B0%ED%9A%8C-%EB%B0%8F-%EC%9D%BC%EB%B3%84-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C) | 권세훈 | /report |✅|
+| GET | [베스트 캐릭터 조회 및 일별 게시글 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Breport%5D-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%A1%B0%ED%9A%8C-%EB%B0%8F-%EC%9D%BC%EB%B3%84-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C) | 권세훈 | /report/:activityYear/:activityMonth |✅|
 
 <br>
 
