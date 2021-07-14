@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|PUT|/edit|edit-action|게시글 수정하기|
+|POST|/activity/edit|edit-action|게시글 수정하기|
 
 <br>
 
