@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|GET|/:activityYear/:activityMonth|report|베스트 캐릭터 조회 및 일별 게시글 조회|
+|GET|report/:activityYear/:activityMonth|report|베스트 캐릭터 조회 및 일별 게시글 조회|
 
 <br>
 
