@@ -20,6 +20,7 @@
 ## 🏹 Request Body
 ```json
 {
+    "nickname" : "@꿍@루@"
 }
 ```
 
@@ -31,19 +32,24 @@
 
 ### 🔵 success 
 
+* 현재 닉네임과 동일한 경우
 ```JSON
 {
     "status": 200,
     "success": true,
-    "message": "닉네임 변경 성공",
-    "data": {
-    }
+    "message": "현재와 같은 닉네임"
+}
+
+* 닉네임 변경 성공
+```JSON
+{
+    "status": 200,
+    "success": true,
+    "message": "닉네임 수정 완료",
 }
 ```
 
-|데이터|타입|설명|
-|------|---|---|
-| | ||
+
 
 
 
@@ -51,7 +57,7 @@
 
 * 서버 에러
 
-```
+```json
 {
     "status": 500,
     "success": false,
