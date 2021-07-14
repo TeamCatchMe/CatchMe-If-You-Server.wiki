@@ -82,7 +82,7 @@
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----: |  :-----: | :-----: | :-----: |:-----:  |
 | GET | [구경하기](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bother%5D-%EC%BA%90%EB%A6%AD%ED%84%B0-%EA%B5%AC%EA%B2%BD%ED%95%98%EA%B8%B0) | 권세훈 | /other |✅|
-| GET | [구경하기 캐릭터 상세정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Breport%5D-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%A1%B0%ED%9A%8C-%EB%B0%8F-%EC%9D%BC%EB%B3%84-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C) | 권세훈 | /other/detail/:user_id/:characterIndex |✅|
+| GET | [구경하기 캐릭터 상세정보 조회](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Bother%5D-%EC%BA%90%EB%A6%AD%ED%84%B0-%EA%B5%AC%EA%B2%BD---%EC%83%81%EC%84%B8%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0) | 권세훈 | /other/detail/:user_id/:characterIndex |✅|
 
 <br>
 
