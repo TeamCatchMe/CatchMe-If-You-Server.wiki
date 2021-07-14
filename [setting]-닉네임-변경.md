@@ -39,6 +39,7 @@
     "success": true,
     "message": "현재와 같은 닉네임"
 }
+```
 
 * 닉네임 변경 성공
 ```JSON
