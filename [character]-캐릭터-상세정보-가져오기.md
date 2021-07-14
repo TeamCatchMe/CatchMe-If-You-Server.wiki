@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|GET|/charcter|character|캐릭터 상세정보 가져오기|
+|GET|/character|character|캐릭터 상세정보 가져오기|
 
 <br>
 
