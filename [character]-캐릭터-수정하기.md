@@ -3,8 +3,7 @@
 |GET|/character/edit|character|캐릭터 수정하기|
 
 <br>
-
-[여기에는 해당 뷰 사진 올라감]
+<img src="https://user-images.githubusercontent.com/54793607/125955952-3e65ac9d-03db-43fc-ac5a-a7e56f425c7c.png"/>
 
 
 ## 🏹 Request Header
