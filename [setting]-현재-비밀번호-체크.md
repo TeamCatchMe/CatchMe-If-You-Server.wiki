@@ -4,7 +4,7 @@
 
 <br>
 
-[여기에는 해당 뷰 사진 올라감]
+![setting_editpw-curr](https://user-images.githubusercontent.com/49263163/125944842-3bb34ca5-c895-45d3-8d7a-f37cb765f1b8.png)
 
 
 ## 🏹 Request Header
