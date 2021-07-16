@@ -43,7 +43,7 @@
             "characterPrivacy": true,
             "characterLevel": 1,
             "characterBirth": "20210713012228",
-            "ResentActivityTime": "20210713024557",
+            "recentActivityTime": "20210713024557",
             "activityCount": 3
         }, ...
 }
