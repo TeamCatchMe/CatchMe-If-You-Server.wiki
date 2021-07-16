@@ -1,6 +1,6 @@
 |메소드|경로|뷰|설명|
 |------|---|---|---|
-|GET|/character/edit|character|캐릭터 수정하기|
+|POST|/character/edit|character|캐릭터 수정하기|
 
 <br>
 <img src="https://user-images.githubusercontent.com/54793607/125955952-3e65ac9d-03db-43fc-ac5a-a7e56f425c7c.png"/>
