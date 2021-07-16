@@ -3,7 +3,7 @@
 |post|/maincard/create|main-card|캐릭터 생성하기|
 
 <br>
-![add-catchu - 2](https://user-images.githubusercontent.com/54793607/125955007-0104c058-671a-4742-b5c7-d35edda575d7.png)
+<img src="https://user-images.githubusercontent.com/54793607/125955947-768f558e-634b-4543-aaee-1377dd11f36f.png"/>
 
 
 ## 🏹 Request Header
