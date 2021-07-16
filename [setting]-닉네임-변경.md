@@ -4,8 +4,7 @@
 
 <br>
 
-[여기에는 해당 뷰 사진 올라감]
-
+![setting_editname-end](https://user-images.githubusercontent.com/49263163/125944844-57631c48-7feb-40c3-8711-bfb39db908b0.png)
 
 ## 🏹 Request Header
 
