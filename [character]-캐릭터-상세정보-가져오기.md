@@ -71,7 +71,6 @@
 | characterPrivacy | Boolean | 캐릭터 공개여부 |
 | characterLevel | Number | 캐릭터 레벨 |
 | characterBirth | String | 캐릭터 생성일 |
-
 | activityCount | Number | 캐릭터가 작성한 게시글 개수 |
 | activity | Array | 캐릭터가 작성한 게시글 |
 | recentActivityTime | String | 캐릭터가 마지막에 활동한 시간 |
