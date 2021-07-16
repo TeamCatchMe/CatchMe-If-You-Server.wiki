@@ -4,7 +4,7 @@
 
 <br>
 
-[여기에는 해당 뷰 사진 올라감]
+<img src="https://user-images.githubusercontent.com/54793607/125955954-c9f1754a-784e-4967-90fa-4b558ee12749.png"/>
 
 
 ## 🏹 Request Header
