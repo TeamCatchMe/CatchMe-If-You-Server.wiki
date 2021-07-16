@@ -3,8 +3,7 @@
 |GET|report/:activityYear/:activityMonth|report|베스트 캐릭터 조회 및 일별 게시글 조회|
 
 <br>
-
-[여기에는 해당 뷰 사진 올라감]
+<img src="https://user-images.githubusercontent.com/54793607/125955963-3fe7eeab-e989-4bc7-bfb2-68bf0ad78cc0.png"/>
 
 
 ## 🏹 Request Header
