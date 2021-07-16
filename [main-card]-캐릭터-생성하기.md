@@ -3,8 +3,7 @@
 |post|/maincard/create|main-card|캐릭터 생성하기|
 
 <br>
-
-[여기에는 해당 뷰 사진 올라감]
+![add-catchu - 2](https://user-images.githubusercontent.com/54793607/125955007-0104c058-671a-4742-b5c7-d35edda575d7.png)
 
 
 ## 🏹 Request Header
