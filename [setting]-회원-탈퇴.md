@@ -4,8 +4,7 @@
 
 <br>
 
-[여기에는 해당 뷰 사진 올라감]
-
+![setting_withdrawal-2](https://user-images.githubusercontent.com/49263163/125944835-910d1bf1-4038-4832-b860-441f7c345851.png)
 
 ## 🏹 Request Header
 
